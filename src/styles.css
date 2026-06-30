@@ -1,0 +1,37 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #fafafa; }
+.app { padding: 16px; max-width: 660px; margin: 0 auto; }
+header { display: flex; justify-content: space-between; align-items: baseline; }
+header h1 { font-size: 20px; }
+.stats { display: flex; gap: 16px; color: #666; font-size: 13px; }
+.row {
+  display: flex; align-items: center; gap: 12px;
+  padding: 0 10px; border-bottom: 1px solid #eee; box-sizing: border-box;
+}
+.row .ref { width: 90px; font-weight: 600; }
+.row .customer { flex: 1; }
+.row .total { width: 90px; text-align: right; }
+.row .version { width: 44px; color: #aaa; font-size: 12px; text-align: right; }
+.row .status { width: 96px; }
+.status.held { color: #c00; }
+.status.shipped { color: #090; }
+
+.filterbar { display: flex; gap: 10px; margin: 12px 0; }
+.filterbar .search { flex: 1; padding: 6px 10px; border: 1px solid #ddd; border-radius: 6px; font-size: 14px; }
+.filterbar .status-filter { padding: 6px 8px; border: 1px solid #ddd; border-radius: 6px; font-size: 14px; }
+
+/* --- assembled feature styles --- */
+.bulkbar, .undobar { display:flex; gap:8px; align-items:center; padding:6px 10px; border-bottom:1px solid #eee; font-size:13px; }
+.bulkbar button, .undobar button { padding:3px 8px; }
+.undo-counts { color:#888; }
+.row input[type=checkbox] { margin-right:6px; }
+.ref-open { background:none; border:none; color:#2563eb; cursor:pointer; padding:0; font:inherit; }
+.assignee { max-width:110px; }
+.presence-tag { font-size:11px; color:#6b7280; margin:0 6px; }
+.presence-editing { color:#b45309; margin-right:6px; }
+.lock-badge { font-size:11px; color:#b91c1c; margin:0 6px; }
+.detail-panel { position:fixed; right:0; top:0; width:320px; height:100%; background:#fff; border-left:1px solid #ddd; box-shadow:-2px 0 8px rgba(0,0,0,.08); padding:16px; overflow:auto; }
+.detail-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+.detail-row { display:flex; justify-content:space-between; padding:4px 0; border-bottom:1px solid #f3f4f6; }
+.detail-history { margin-top:12px; }
+.detail-history-title { font-weight:600; margin-bottom:6px; }
+.detail-history-row { display:flex; gap:8px; font-size:12px; color:#555; padding:2px 0; }
