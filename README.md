@@ -31,9 +31,9 @@ Other scripts: `npm run build`, `npm run preview`, `npx vitest run` (tests).
 
 ## Layout
 
-- `src/store` — Redux store + ordersSlice (optimistic core)
-- `src/sync` — SyncClient + mock server/feed
-- `src/hooks` — orders selectors, sync, visible-id derivation
-- `src/components` — list, row, filter bar, bulk bar, undo bar
+- `src/store` - Redux store + ordersSlice (optimistic core)
+- `src/sync` - SyncClient + mock server/feed
+- `src/hooks` - orders selectors, sync, visible-id derivation
+- `src/components` - list, row, filter bar, bulk bar, undo bar
 - `src/selection`, `src/bulk`, `src/detail`, `src/history`, `src/merge`,
-  `src/presence`, `src/locks` — feature modules
+  `src/presence`, `src/locks` - feature modules
